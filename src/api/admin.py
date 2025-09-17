@@ -37,7 +37,9 @@ class ItemAdmin(ModelView):
     form_labels = column_labels
     can_export = True
     can_port = True
-
+    column_exclude_list = ('descripcion', 'numero_registro_general')
+    form_excluded_columns = ('numero_registro_general')
+    column_default_sort = ('nombre', True)
 # Función de configuración de admin
 def setup_admin(app):
     app.secret_key = os.environ.get('FLASK_APP_KEY', 'sample key')

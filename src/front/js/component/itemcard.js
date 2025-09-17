@@ -11,7 +11,6 @@ export const ItemCard = ({ item }) => {
             />
             <div className="overlay">
                 <h3>{item.nombre.toUpperCase()}</h3>
-                <p>{item.descripcion}</p>
                 <Link to={`/items/${item.id}`}>Ver artículo</Link>
             </div>
         </div>
